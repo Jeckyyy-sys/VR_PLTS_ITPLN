@@ -1,0 +1,509 @@
+Added 364 BoxColliders and 144 MeshColliders. Existing/parent coverage=2214; non-solid visual details=1337. Character radius=.22, skin=.02, step=.25.
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+Reference vegetation/Branching tree crown 8 : MeshCollider
+Exterior reference finishing/Road fence bay 1 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Entrance bin/Sloping bin lid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Left safety storage beside demonstration/Fire extinguisher wall cabinet : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Service door header : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office continuous side rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Low battery rack rail : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+Exterior reference finishing/Road fence bay 6 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Analog meter scale : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Battery raised lid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Rack standing foot : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Service door jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office rear rail : BoxCollider
+Exterior reference finishing/Road fence bay 5 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office continuous side rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+Exterior reference finishing/Instrument PV glass : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+Local video environment refinements/Video approach hedge 0 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Wall meter box : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Perforated rack upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Analog meter scale : BoxCollider
+OffGridCabinet/Simulation Status/Status Background : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+Exterior reference finishing/Rear rising pipe : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Low rack end : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Wooden cabinet side : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Entrance bin/Yellow bin flap : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Wooden cabinet centre shelf : BoxCollider
+Exterior reference finishing/Instrument PV frame : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Exterior reference finishing/Pipe flange : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Whiteboard writing face : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Reference vegetation/Branching tree crown 7 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Perforated rack upright : BoxCollider
+Reference vegetation/Entrance hedge 2 : MeshCollider
+Local video environment refinements/Video approach hedge 4 : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Bench unit control knob : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Exterior reference finishing/Road fence bay 0 : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Continuous pleated curtains : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Rear window rail : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Charger assembly clearance/Charger face : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Red whiteboard marker : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Bench unit black face : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/MC4 connector sample : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Raised internal electrical module : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Road fence bay 4 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Unit carry handle : BoxCollider
+Exterior reference finishing/Road fence bay 5 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Front fence bay 0 frame rail : MeshCollider
+Exterior reference finishing/White utility screen : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Top clamp : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Wooden cabinet side : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Rear window rail : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Open access gate frame rail : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+Reference vegetation/Branching tree crown 1 : MeshCollider
+Exterior reference finishing/Road fence bay 4 : MeshCollider
+Reference vegetation/Tiered garden shrub 2 level 3 : MeshCollider
+Local video environment refinements/Video approach hedge 1 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Raised internal electrical module : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Hollow rail sample : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office side upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Meter selector : MeshCollider
+Reference vegetation/Tiered garden shrub 2 level 1 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Foot floor anchor : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter scale : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Steel crossmember : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Yellow bench unit : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Continuous metal cross rail : BoxCollider
+Reference vegetation/Leaf canopy 1 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+Exterior reference finishing/Continuous pleated curtains : MeshCollider
+Reference vegetation/Topiary trunk 1 : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Deep cycle battery : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door rail : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Right hinge : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door stile : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Rear gridded window : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Front fence bay 1 : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Rail channel opening : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Left safety storage beside demonstration/Fire cabinet dark window : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Raised internal electrical module : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Continuous aluminium glazing rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Low rack end : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter scale : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Reference vegetation/Branching tree crown 2 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Continuous aluminium glazing rail : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/MC4 connector sample : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/PV wall bracket : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module aluminium frame : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Perforated rack upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Steel upright : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office fixed return rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Galvanized continuous backing : BoxCollider
+Exterior reference finishing/Road fence bay 0 frame rail : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/MC4 connector sample : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Raised internal electrical module : BoxCollider
+Reference vegetation/Leaf canopy 3 : MeshCollider
+Reference vegetation/Entrance hedge 4 : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Open access gate frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Battery raised lid : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Exterior reference finishing/Front fence bay 1 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Exterior reference finishing/Approach anti slip grooves : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Terminal box recessed body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Foot floor anchor : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+Reference vegetation/Branching tree crown 5 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Bench unit black face : BoxCollider
+Reference vegetation/Tiered garden shrub 1 level 3 : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Exterior precision IMG_7484/Curved hall roof : MeshCollider
+Local video environment refinements/Video approach hedge 2 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Bench lower shelf : BoxCollider
+Reference vegetation/Leaf canopy 7 : MeshCollider
+Exterior reference finishing/Front fence bay 0 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Wooden cabinet rear : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Sunny Island Multicluster enclosure : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Foot floor anchor : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Reference vegetation/Tiered garden shrub 2 level 2 : MeshCollider
+Exterior reference finishing/Road fence bay 5 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+Reference vegetation/Entrance hedge 1 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Deep cycle battery : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Exterior reference finishing/Pipe flange : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office fixed return rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Sunny Tripower blue cover : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Charger assembly clearance/Analog meter scale : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Road fence bay 2 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Continuous metal cross rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module dark cells : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door rail : BoxCollider
+Local video environment refinements/Video approach hedge 5 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Black floor induction motor : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office rear rail : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Hollow rail sample : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office side upright : BoxCollider
+Exterior reference finishing/Rear sensor upright : MeshCollider
+Exterior reference finishing/Road fence bay 2 frame rail : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office full timber floor : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+Reference vegetation/Leaf canopy 6 : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Top clamp : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Rack standing foot : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office continuous side rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Terminal box recessed body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office rear jamb : BoxCollider
+Exterior reference finishing/Road fence bay 4 frame rail : MeshCollider
+OffGridCabinet/Simulated AC Motor/Motor Rotor/Rotor Blade : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Charger assembly clearance/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office rear rail : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Entrance wall display : BoxCollider
+Exterior reference finishing/Gate pull handle : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+Exterior reference finishing/Rear cross site pipe : MeshCollider
+Local video environment refinements/Video approach hedge 3 : MeshCollider
+Reference vegetation/Entrance hedge 5 : MeshCollider
+Reference vegetation/Leaf canopy 2 : MeshCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Foot floor anchor : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office rear jamb : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Road fence bay 1 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office entrance lintel : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Exterior reference finishing/Valve riser : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Rear window jamb : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office entrance jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Service door jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter scale : BoxCollider
+Exterior reference finishing/Road fence bay 3 : MeshCollider
+Reference vegetation/Branching tree crown 3 : MeshCollider
+Exterior reference finishing/Road fence bay 6 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/White doorway notice : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor foot : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Rear window jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+Exterior reference finishing/Road fence bay 1 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Environment detail pass 20261125/Rear tree detailed leaf crown : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Raised internal electrical module : BoxCollider
+Reference vegetation/Leaf canopy 5 : MeshCollider
+Exterior reference finishing/Main red service pipe : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Service door mat : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Battery raised lid : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/PV aluminium backing : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office side upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Entrance bin/Grey bin body : BoxCollider
+Reference vegetation/Tiered garden shrub 1 level 2 : MeshCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Exterior reference finishing/Continuous aluminium glazing rail : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Service door handle : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office entrance jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+Exterior reference finishing/Road fence bay 6 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Yellow bench unit : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Perforated rack upright : BoxCollider
+Exterior reference finishing/Pipe flange : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Battery raised lid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Yellow motor shaft cap : MeshCollider
+Exterior reference finishing/Open access gate : MeshCollider
+Reference vegetation/Leaf canopy 4 : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Continuous aluminium glazing rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Front fence bay 0 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Low battery rack rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office entrance jamb : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module dark cells : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/PV wall bracket : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor foot : BoxCollider
+Exterior reference finishing/Road fence bay 3 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office side upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Left safety storage beside demonstration/Storage grey door : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Bench unit control knob : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module column grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Deep cycle battery : BoxCollider
+Reference vegetation/Topiary trunk 2 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Rack standing foot : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Deep cycle battery : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door handle : BoxCollider
+Reference vegetation/Entrance hedge 3 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Rail channel opening : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Reference vegetation/Branching tree crown 6 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Whiteboard frame : BoxCollider
+OffGridCabinet/Simulated AC Motor/Motor Rotor/Rotor Blade : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Blue doorway notice : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+Entrance layout correction IMG_7484/End facade extension - Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter display recess : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Yellow motor shaft cap : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Charger assembly clearance/Red battery charger : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Separated accessory samples/Top clamp : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+Exterior reference finishing/Road fence bay 2 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Perforated rack upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Analog meter scale : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect body : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Continuous metal cross rail : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office side upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Rack standing foot : BoxCollider
+PLTS Laboratory Interior/Interior clash repair IMG7468/Office open glass leaf repaired/Office door stile : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Reference vegetation/Leaf canopy 8 : MeshCollider
+Entrance layout correction IMG_7484/End facade extension - Continuous aluminium glazing rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 1 hollow cabinet/Right hinge : BoxCollider
+Exterior reference finishing/Pipe flange : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+Exterior reference finishing/Valve wheel : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Charger assembly clearance/Charger handle : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Right auxiliary isolator : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Blue inverter housing : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Left safety storage beside demonstration/White electrical storage cabinet : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Steel upright : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right curtain extension/Curtain fold : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Road fence bay 3 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+Exterior reference finishing/Road fence bay 0 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear doorway window and reference notices/Blue doorway notice : BoxCollider
+Exterior reference finishing/Road fence bay 7 : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Unit carry handle : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module row grid : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Rear battery racks and test bench/Analog meter bezel : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 2 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/Terminal lower port : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Black floor induction motor : MeshCollider
+Exterior reference finishing/Road fence bay 7 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Office glazing detail/Office TV screen : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Reference vegetation/Branching tree crown 4 : MeshCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Lower electrical enclosure : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+Exterior reference finishing/Road fence bay 7 frame rail : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Inverter LCD : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Raised internal electrical module : BoxCollider
+Exterior reference finishing/Curtain wall mullion : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Marker tray : BoxCollider
+Exterior reference finishing/Front fence bay 1 frame rail : MeshCollider
+Exterior reference finishing/Continuous aluminium glazing rail : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - six Sunny Island inverters/Yellow rounded inverter cover : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 3 hollow cabinet/Raised internal electrical module : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Front left whiteboard and safety cabinet/Whiteboard eraser : BoxCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Tripower side cooling rib : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module column grid : BoxCollider
+Reference vegetation/Tiered garden shrub 1 level 1 : MeshCollider
+Environment detail pass 20261125/Sidewalk transverse joint : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/FSC 4 hollow cabinet/Right hinge : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Motor cooling fin : MeshCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Interior reference finishing/Distribution switches behind covers/DC disconnect switch : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Leaning demonstration PV samples/Sample module aluminium frame : BoxCollider
+PLTS Laboratory Interior/Interior corrected from IMG7468/Right bank - fuel save and multicluster/Terminal box recessed body : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Wall demonstration mounting and accessories/Overhead demonstration PV module/Demo photovoltaic cell : BoxCollider
+PLTS Laboratory Interior/Interior video refinement IMG7468/Office glazing detail/Office TV rear housing : BoxCollider
+Exterior reference finishing/Flange bolt : MeshCollider
+Exterior reference finishing/Flange bolt : MeshCollider

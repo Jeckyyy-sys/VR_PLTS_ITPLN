@@ -1,0 +1,6 @@
+Reference IMG_7468.MOV, entry at 00:03 and rear at 06:10. Visual proportion estimate, not surveyed dimensions.
+Room footprint changed 9 x 12.6 to 10.2 x 10.2 Unity metres. Main office side run reduced approximately 6.33 to 4.6 m; partition moved 0.6 m west.
+Equipment assemblies retain their scales. Door, XR rig, exterior learning-station/panel group and cabinets retained. Roof western edge extended and solid tower proxy notched only at room overlap.
+Backup: Backups/InteriorProportions7468/BeforeWidthCorrection-20261125-221751.unity
+
+Final validation 2026-11-27: saved room footprint 10.2 x 10.2, 16 aisle/west-extension capsule samples clear, no missing scripts or materials. Play Mode frames advanced 964 to 1176; both sliding doors opened and closed; doorway capsule clear. Test invoked through script, not headset input. Landing negative X scale normalized with identical renderer bounds. Editor left in Edit Mode, existing auto-tick remains enabled. Console had zero errors. Screenshot refreshed under Screenshots/InteriorReview/WidthCorrected.

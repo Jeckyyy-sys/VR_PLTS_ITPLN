@@ -1,0 +1,1 @@
+PASS real simulated HMD tracking: requested 1.35 m; camera moved 0.360 m and stopped before wall. Blocked frames=22. Frames 554 -> 619

@@ -1,0 +1,38 @@
+using System;using System.IO;using System.Linq;using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;using UnityEngine.XR.Interaction.Toolkit.Interactables;
+public static class BuildFuelSaveInteriors {
+ const string F="Assets/PLTS/FuelSavePhotoReference/";static Material white,dark;static int serial;
+ static GameObject Box(Transform p,string n,Vector3 pos,Vector3 size,Material mat,bool collision=false){var g=GameObject.CreatePrimitive(PrimitiveType.Cube);g.name=n;g.transform.SetParent(p,false);g.transform.localPosition=pos;g.transform.localScale=size;g.GetComponent<Renderer>().sharedMaterial=mat;if(!collision)UnityEngine.Object.DestroyImmediate(g.GetComponent<Collider>());return g;}
+ static Vector2 UV(float[] c,float u,float v,Texture2D tex){var top=Vector2.Lerp(new Vector2(c[0],c[1]),new Vector2(c[2],c[3]),u);var bot=Vector2.Lerp(new Vector2(c[6],c[7]),new Vector2(c[4],c[5]),u);var q=Vector2.Lerp(top,bot,v);return new Vector2(q.x/tex.width,1-q.y/tex.height);}
+ static void Surface(Transform p,string n,float w,float h,float z,Material m,float[] corners,Rect area){var tex=(Texture2D)m.mainTexture;var g=new GameObject(n);g.transform.SetParent(p,false);float l=(area.x-.5f)*w,r=(area.xMax-.5f)*w,t=(.5f-area.y)*h,b=(.5f-area.yMax)*h;var mesh=new Mesh();mesh.vertices=new[]{new Vector3(l,t,z),new Vector3(r,t,z),new Vector3(r,b,z),new Vector3(l,b,z)};mesh.uv=new[]{UV(corners,area.x,area.y,tex),UV(corners,area.xMax,area.y,tex),UV(corners,area.xMax,area.yMax,tex),UV(corners,area.x,area.yMax,tex)};mesh.triangles=new[]{0,1,2,0,2,3};mesh.RecalculateNormals();mesh.RecalculateBounds();AssetDatabase.CreateAsset(mesh,F+"InteriorMesh"+(serial++)+".asset");g.AddComponent<MeshFilter>().sharedMesh=mesh;g.AddComponent<MeshRenderer>().sharedMaterial=m;}
+ public static string CorrectTextureImport(){
+ var root=GameObject.Find("Right bank - fuel save and multicluster");int[] sw={1142,1287,1724},sh={858,722,970};
+ for(int j=0;j<3;j++){string path=F+"Interior"+(j+1)+".png";var tex=AssetDatabase.LoadAssetAtPath<Texture2D>(path);float sx=(float)tex.width/sw[j],sy=(float)tex.height/sh[j];foreach(var r in root.GetComponentsInChildren<MeshRenderer>().Where(r=>r.sharedMaterial&&r.sharedMaterial.mainTexture==tex)){var mesh=r.GetComponent<MeshFilter>().sharedMesh;mesh.uv=mesh.uv.Select(uv=>new Vector2(uv.x*sx,1-(1-uv.y)*sy)).ToArray();EditorUtility.SetDirty(mesh);}var imp=(TextureImporter)AssetImporter.GetAtPath(path);imp.npotScale=TextureImporterNPOTScale.None;imp.wrapMode=TextureWrapMode.Clamp;imp.SaveAndReimport();}
+ AssetDatabase.SaveAssets();EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene());return "Preserved original photo dimensions and corrected all interior UV coordinates.";
+ }
+ public static string Build(){
+ var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();if(scene.name!="ITPLNCampusPLTS"||EditorApplication.isPlaying)throw new Exception("Edit mode campus required");var root=GameObject.Find("Right bank - fuel save and multicluster").transform;if(root.GetComponentsInChildren<FuelSaveCabinetDoor>().Length>0)throw new Exception("Already installed");
+ EditorSceneManager.SaveScene(scene,"Backups/FuelSavePhoto/BeforeDoors-"+DateTime.Now.ToString("yyyyMMdd-HHmmss")+".unity",true);AssetDatabase.Refresh();
+ white=AssetDatabase.LoadAssetAtPath<Material>("Assets/PLTS/InteriorReferenceCorrection/Warm equipment white.mat");dark=AssetDatabase.LoadAssetAtPath<Material>("Assets/PLTS/InteriorReferenceCorrection/Graphite.mat");var mats=new Material[3];
+ for(int j=0;j<3;j++){string path=F+"Interior"+(j+1)+".png";var imp=(TextureImporter)AssetImporter.GetAtPath(path);imp.maxTextureSize=2048;imp.npotScale=TextureImporterNPOTScale.None;imp.wrapMode=TextureWrapMode.Clamp;imp.SaveAndReimport();mats[j]=new Material(Shader.Find("Universal Render Pipeline/Unlit"));mats[j].SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(path));AssetDatabase.CreateAsset(mats[j],F+"Cabinet interior "+(j+1)+".mat");}
+ // The former solid bank collider would occlude ray selection and the open cavities.
+ foreach(var c in root.GetComponents<Collider>())UnityEngine.Object.DestroyImmediate(c);
+ float[] xs={-.58f,.13f,.84f,1.48f};float[] widths={.57f,.57f,.57f,.53f};float[][] crops={new float[]{235,160,830,154,920,770,170,785},new float[]{245,0,1040,0,1100,720,210,720},new float[]{360,0,1350,0,1470,930,230,930}};
+ for(int i=0;i<4;i++){
+ float x=xs[i],w=widths[i];var body=root.Cast<Transform>().First(t=>t.name=="Fuel Save Controller enclosure"&&Mathf.Abs(t.localPosition.x-x)<.01f);body.gameObject.SetActive(false);body.name="Original solid enclosure "+(i+1)+" inactive";
+ var shell=new GameObject("FSC "+(i+1)+" hollow cabinet").transform;shell.SetParent(root,false);shell.localPosition=new Vector3(x,2.13f,0);
+ Box(shell,"Rear mounting plate",new Vector3(0,0,.065f),new Vector3(w,.69f,.025f),white,true);
+ foreach(float side in new[]{-1f,1f}){Box(shell,"Enclosure side",new Vector3(side*(w/2-.009f),0,-.044f),new Vector3(.018f,.69f,.22f),white,true);Box(shell,"Enclosure top bottom",new Vector3(0,side*.336f,-.044f),new Vector3(w,.018f,.22f),white,true);}
+ int refIndex=Math.Min(i,2);float iw=w-.05f,ih=.64f;Surface(shell,"Reference interior "+(refIndex+1),iw,ih,.045f,mats[refIndex],crops[refIndex],new Rect(0,0,1,1));
+ Rect[] modules=refIndex==0?new[]{new Rect(.16f,.37f,.32f,.28f),new Rect(.53f,.34f,.10f,.30f),new Rect(.66f,.36f,.19f,.27f),new Rect(.86f,.33f,.11f,.32f),new Rect(.09f,.75f,.47f,.12f),new Rect(.65f,.75f,.29f,.12f)}:refIndex==1?new[]{new Rect(.09f,.20f,.47f,.26f),new Rect(.77f,.13f,.11f,.28f),new Rect(.89f,.14f,.07f,.31f),new Rect(.63f,.76f,.12f,.12f),new Rect(.80f,.74f,.16f,.14f)}:new[]{new Rect(.08f,.40f,.10f,.18f),new Rect(.19f,.40f,.14f,.18f),new Rect(.34f,.41f,.20f,.16f),new Rect(.85f,.32f,.08f,.26f),new Rect(.12f,.77f,.43f,.11f)};
+ foreach(var a in modules){Box(shell,"Raised internal electrical module",new Vector3((a.center.x-.5f)*iw,(.5f-a.center.y)*ih,.023f),new Vector3(a.width*iw,a.height*ih,.045f),dark);Surface(shell,"Module reference face",iw,ih,-.001f,mats[refIndex],crops[refIndex],a);}
+ var hinge=new GameObject("FSC door "+(i+1)+" - "+(i==0?"PV main controller":i==1?"Interface":"Data acquisition")).transform;hinge.SetParent(root,false);hinge.localPosition=new Vector3(x+w/2,2.13f,-.164f);
+ var leaf=Box(hinge,"Moving cabinet door",new Vector3(-w/2,0,0),new Vector3(w,.69f,.018f),white);var selectCollider=hinge.gameObject.AddComponent<BoxCollider>();selectCollider.center=new Vector3(-w/2,0,0);selectCollider.size=new Vector3(w,.69f,.025f);
+ var face=root.Cast<Transform>().First(t=>t.name=="FSC "+(i+1)+" original label and SMA");face.SetParent(hinge,true);var fp=face.localPosition;fp.z=-.011f;face.localPosition=fp;
+ foreach(var t in root.Cast<Transform>().Where(t=>(t.name=="Cabinet square latch"||t.name=="Latch keyhole")&&Mathf.Abs(t.localPosition.x-(x-w/2+.041f))<.015f).ToArray())t.SetParent(hinge,true);
+ // Inner sheet and gasket remain visible from the open side.
+ foreach(float side in new[]{-1f,1f}){Box(hinge,"Door gasket vertical",new Vector3(-w/2+side*(w/2-.025f),0,.013f),new Vector3(.009f,.64f,.008f),dark);Box(hinge,"Door gasket horizontal",new Vector3(-w/2,side*.317f,.013f),new Vector3(w-.04f,.009f,.008f),dark);Box(shell,"Right hinge",new Vector3(w/2,side*.25f,-.15f),new Vector3(.021f,.075f,.028f),white);}
+ var interaction=hinge.gameObject.AddComponent<XRSimpleInteractable>();interaction.colliders.Add(selectCollider);hinge.gameObject.AddComponent<FuelSaveCabinetDoor>();
+ }
+ AssetDatabase.SaveAssets();EditorSceneManager.SaveScene(scene);return "Four independent right-hinged XR doors; interiors mapped 1,2,3,3; hollow shell colliders installed.";
+ }
+}

@@ -1,0 +1,1 @@
+PASS: 4 XR select events independently animate to -100 degrees and return to closed. Frames 1458 -> 1727. Interior reference order: 1,2,3,3.

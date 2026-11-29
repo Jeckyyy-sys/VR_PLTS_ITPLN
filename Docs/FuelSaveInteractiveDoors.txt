@@ -1,0 +1,27 @@
+Fuel Save Controller interactive doors — 2026-11-28
+Scene: Assets/Scenes/ITPLNCampusPLTS.unity
+
+Four independent right-hand hinges, animated from closed to -100 degrees.
+XR Select on the moving door toggles it; a second selection closes it.
+Desktop mouse selection is supported when XR is not active and a camera receives mouse events.
+Scene is saved with all doors closed; Editor left outside Play Mode.
+
+Interior mapping left to right: supplied images 1, 2, 3, 3.
+User explicitly confirmed fourth cabinet uses third interior reference.
+Hollow cabinet shell and raised internal modules are geometry; equipment labels,
+fine wiring and component details use photographic surfaces. Electrical internals
+are visual references, not a functional electrical simulation.
+Original solid enclosure meshes retained inactive. Aggregate bank collider removed
+and replaced by hollow shell/door colliders so the interior can be seen/accessed.
+
+Runtime: Assets/PLTS/FuelSavePhotoReference/FuelSaveCabinetDoor.cs
+Builder: AgentScripts/BuildFuelSaveInteriors.cs (Build once)
+Correction helper CorrectTextureImport was used once for legacy NPOT import UVs;
+do not run it again on the corrected assets. New builds preserve source dimensions.
+Backup: Backups/FuelSavePhoto/BeforeDoors-*.unity
+
+Verification: AgentScripts/VerifyFuelSaveDoors.cs invokes the actual XR select events,
+checks first-door independence, checks all four open angles and closed rotations.
+Passed with frames advancing 916 to 1204; Console has zero errors.
+This verifies event wiring/animation in Editor, not a physical headset controller session.
+Screenshots/FuelSaveDoors/Open.png and Closed.png inspected/available.

@@ -1,0 +1,1 @@
+PASS two architectural doors open and close using XR Select, with attached colliders. Frames 536 -> 699

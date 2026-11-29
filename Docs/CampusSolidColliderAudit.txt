@@ -1,0 +1,26 @@
+CharacterController enabled=True detectCollisions=True radius=0.22
+Deep cycle battery: collider=parent, direct surface hit=False
+Fire extinguisher wall cabinet: collider=BoxCollider, direct surface hit=True
+Sunny Island metal body: collider=parent, direct surface hit=False
+Deep cycle battery: collider=parent, direct surface hit=False
+Deep cycle battery: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=parent, direct surface hit=False
+Sunny Island metal body: collider=parent, direct surface hit=False
+Sunny Island metal body: collider=parent, direct surface hit=False
+Deep cycle battery: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=parent, direct surface hit=False
+Deep cycle battery: collider=parent, direct surface hit=False
+Sunny Island metal body: collider=parent, direct surface hit=False
+West wall: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=parent, direct surface hit=False
+Deep cycle battery: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=parent, direct surface hit=False
+Sunny Island metal body: collider=parent, direct surface hit=False
+Deep cycle battery: collider=parent, direct surface hit=False
+Blue inverter housing: collider=BoxCollider, direct surface hit=True
+White electrical storage cabinet: collider=BoxCollider, direct surface hit=True
+Sunny Island metal body: collider=parent, direct surface hit=False
+Deep cycle battery: collider=parent, direct surface hit=False
+Test bench wooden top: collider=BoxCollider, direct surface hit=True
+Deep cycle battery: collider=parent, direct surface hit=False

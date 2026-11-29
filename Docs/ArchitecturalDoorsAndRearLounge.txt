@@ -1,0 +1,17 @@
+2026-11-29 — ITPLNCampusPLTS
+Office glass leaf and PV yard gate now have independent XR Select toggles with
+90-degree hinge animation. Scene saved with both doors closed. Existing mesh,
+handle and moving colliders follow each hinge; fixed gate posts remain stationary.
+Runtime: Assets/PLTS/FuelSavePhotoReference/ArchitecturalSwingDoor.cs
+Builder: AgentScripts/FinishDoorsAndRearLounge.cs
+
+Rear empty area furnished with two benches, tables, planters, shelving and a
+noticeboard, on a continuous collidable tiled floor. Furniture is collidable.
+Annex roof triangles clipped at the campus boundary (x=-6.98 behind z=6.98),
+retaining the wider front section. Updated roof mesh collider uses the same mesh.
+Verified zero roof vertices inside x<-7 and z>7; new rear floor/wall remain east
+of the campus wall. Backup: Backups/ArchitectureDoors/Before-*.unity.
+
+Play-mode XR event test: both leaves reach open and closed poses; frames 536-699.
+Console errors: zero. Visual inspection: Screenshots/ArchitectureDoors/Open0.png,
+Open1.png, Review2.png, Review3.png. Editor returned to Edit Mode.

@@ -1,0 +1,24 @@
+Desktop simulator collision correction — 2026-11-29
+
+Cause: XRInteractionSimulator.ProcessPoseInput changes simulated HMD and controller
+tracking poses directly in FPS mode. This is not CharacterController.Move, so the
+previous collider pass and capsule-only tests did not constrain keyboard WASD.
+
+SimulatorBodyCollision on the existing XR Origin resolves simulator FPS camera
+displacement through its actual CharacterController in LateUpdate. It compensates
+the entire rig so controllers remain aligned with the camera, and only runs while
+the desktop simulator is enabled and in FPS mode. Normal physical headset tracking
+is not intentionally constrained. Explicit tracking resets/teleports over 3 m reset
+the anchor. Switching to individual device manipulation also resets the anchor.
+
+Saved scene: Assets/Scenes/ITPLNCampusPLTS.unity
+Runtime: Assets/PLTS/FuelSavePhotoReference/SimulatorBodyCollision.cs
+Backup: Backups/CollisionPass/BeforeSimulator-*.unity
+Installer and runtime regression: AgentScripts/FixSimulatorCollision.cs
+
+Verification injects translation into the real simulator HMD state and allows its
+normal input/TrackedPoseDriver pipeline to update the actual player camera. A
+temporary wall is removed afterward and the tracking/rig pose is restored.
+Requested travel 1.35 m; actual camera travel 0.360 m, stopped at the wall.
+22 blocked frames, player frames 554 -> 619. Unity Console: no errors.
+Editor returned to Edit Mode after testing.

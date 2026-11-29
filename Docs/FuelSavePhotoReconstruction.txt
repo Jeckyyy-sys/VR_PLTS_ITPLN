@@ -1,0 +1,26 @@
+Fuel Save rack reconstruction — 2026-11-28
+Scene: Assets/Scenes/ITPLNCampusPLTS.unity
+Reference: supplied codex-clipboard-29c6bc0e-8087-4c54-a042-fa6d7809f274.png
+
+Replaced active two-controller assembly with four upper cabinets. Preserved previous
+assembly inactive and saved a scene copy under Backups/FuelSavePhoto before editing.
+Rebuilt Multicluster lower-left, Sunny Tripower blue/black housing, three terminal
+enclosures, lower disconnects and modules, standing frame, cable routes, two floor
+motors and shaft caps. Per-equipment photographic UV surfaces retain real printed
+labels and wiring detail; surrounding housings, latches, frame and leads are geometry.
+Transparent terminal interiors are reference surfaces, not simulated electrical parts.
+Model dimensions are inferred from the photograph within the existing rack space;
+surveyed dimensions and full concealed equipment geometry were not available.
+
+Builder: AgentScripts/RebuildFuelSavePhoto.cs (Build then Refine, each once).
+Source image and generated materials/meshes: Assets/PLTS/FuelSavePhotoReference.
+Root world position (1.32, 0.47, 6.76), yaw 90 degrees, scale 1.
+Existing neighboring six-inverter bank and blue training station preserved.
+
+Validation:
+- Build compiled without diagnostics; scene saved in Edit Mode.
+- Assembly audit: no cross-group equipment intersections, no foreign room renderers.
+- 51 primary equipment/structure bounds checked: only two intentional wall junctions.
+- Unity Console: 0 errors.
+- Render inspected: Screenshots/InteriorReview/FuelSavePhotoFinal/Detail0.png.
+Exact 100 percent dimensional/photometric equivalence has not been established.

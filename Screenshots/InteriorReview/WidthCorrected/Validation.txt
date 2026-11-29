@@ -1,0 +1,10 @@
+Missing scripts=0
+Scene dirty=True
+Room footprint=10.2x10.2 floor collider top=0.47
+Aligned=Right bank - fuel save and multicluster
+Aligned=Right bank - six Sunny Island inverters
+Aligned=Huawei inverter wall assembly
+Aligned=Blue training panel and motor
+Aisle/west extension samples=16
+Missing/error materials=0
+Rear equipment bounds=(-4.23, 0.47, 10.76) to (0.68, 1.96, 12.10)

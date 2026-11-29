@@ -1,0 +1,12 @@
+Interior clash correction, 2026-11-27
+Reference: IMG_7468.MOV, entry 00:03, rear batteries 06:10, Huawei/office 06:20, accessory board 08:20, whiteboard and fire storage 08:55, trainer/bin 09:40.
+Scene: Assets/Scenes/ITPLNCampusPLTS.unity
+Backup: Backups/InteriorProportions7468/BeforeClashRepair-20261127-175915.unity
+
+Corrected safety cabinet intersecting the accessory board and overhead PV module; trainer/bin intersection; exterior tower fin and remaining window surfaces intruding into interior; canopy lip extending inside entry; duplicated accessory samples and breakers; blue inverter touching multicluster box; rear table/rack clearances. Rebuilt office partitions as continuous four-bay frame with separate fixed return, open doorway, and rear closure. Moved desk for unobstructed side access. Preserved room footprint and main sliding entrance.
+
+Checks: 49 primary equipment/structure oriented bounds tested with Physics.ComputePenetration. No equipment penetrations >6mm remain; only two intentional wall-corner joins. Separate equipment group renderer checks have no unintended cross-group intersections. No foreign renderers inside inset room bounds. Central aisle 16 capsule samples clear; office entry and desk-side path capsule samples clear. No missing scripts/error materials. Console error count zero. Scene saved, Editor in Edit Mode. No headset/performance test in this pass.
+
+Captured six detail views in Screenshots/InteriorReview/ClashAfter and three overall views in Screenshots/InteriorReview/ClashAfterOverview.
+Metric dimensions, unseen details, finishes and small labels remain visual approximations; this is not a measured 100-percent reconstruction.
+Final live adjustments after builder: overhead module local Z -0.10; tabletop width 1.15 and center X 1.61 with coordinated fittings; blue inverter assembly local X +0.055; office desk world X -0.15.

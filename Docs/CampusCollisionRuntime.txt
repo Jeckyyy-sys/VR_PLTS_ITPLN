@@ -1,0 +1,3 @@
+PASS body movement blocked by Blue inverter housing
+PASS body movement blocked by Fire extinguisher wall cabinet
+Frames 1161 -> 1269

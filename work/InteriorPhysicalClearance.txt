@@ -1,0 +1,3 @@
+Checked 51 primary equipment/structure bounds. Penetrations >6 mm=2
+West wall <> South wall depth=0.135
+West wall <> North wall depth=0.135
