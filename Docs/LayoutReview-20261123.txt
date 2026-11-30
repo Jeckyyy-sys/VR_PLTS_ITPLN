@@ -40,3 +40,12 @@ Moved Huawei display to front-left, corrected overhead PV pitch/span, added offi
 Builders: Assets/Editor/PLTSLayoutReview/InteriorReferenceCorrection.cs, then work/FinishInteriorCorrection.cs (live eval).
 Views: Screenshots/InteriorReview/Corrected/View0.png through View4.png.
 Limitations: metric dimensions estimated; small unreadable details and exact electrical wiring not certified. No 100 percent likeness claim. Existing URP disables additional lights/shadows; graphics pipeline left unchanged. No headset performance test, commit, or push.
+
+2026-11-29 Rear reference photo correction and sliding door
+Backup: Backups/LayoutReview-20261123/BeforeRearSlidingDoor-20261129-212350.unity
+Preserved current 10.2 x 10.2 room proportions found on entry. Shifted rack/test-bench assembly right, moved low rack forward and to the right to free doorway approach. Added lower laboratory poster, framed policy notice and small meter using supplied reference photo.
+Rear service door now uses existing LaboratorySlidingDoor + XRSimpleInteractable. Leaf includes glazing, grid, handle and frames; slideDistance 1.3, speed .85. Solid rear wall retained inactive and replaced with opening returns/lintel. Threshold and shallow passage added behind door.
+Runtime validation: OPEN PASS local x=-2.55; CLOSE PASS local x=-3.85. Open and Closed images in Screenshots/InteriorReview/November29. No headset test; XR select integration reused, toggle and motion tested in Play Mode.
+Layout remains an approximation; no 100 percent likeness claim. No git commit or push.
+
+2026-11-29 Bench orientation follow-up: table regrouped, length 1.85 m along right wall (yaw 90), equipment kept in original proportions and faces into room. Inverter rear edge z12.94 with 0.20 m wall clearance. Four upper photo frames remapped using 16x16 projective UV meshes and tighter corner coordinates; original texture preserved. Backup BeforeLengthwiseBench-20261129-213751.unity. Sliding service door retained. Capture: Screenshots/InteriorReview/November29/Closed.png. Script: work/CorrectBenchOrientation.cs.
