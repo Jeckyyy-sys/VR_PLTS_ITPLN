@@ -1,0 +1,15 @@
+PASS Both batteries installed permit generation
+PASS Removing battery 0 immediately cuts inverter and branches
+PASS No energy accumulated with battery 0 missing
+PASS Dashboard explains battery interlock
+PASS START cannot bypass missing battery
+PASS Reinstall battery 0 resumes running simulation
+PASS Removing battery 1 immediately cuts inverter and branches
+PASS No energy accumulated with battery 1 missing
+PASS Dashboard explains battery interlock
+PASS START cannot bypass missing battery
+PASS Reinstall battery 1 resumes running simulation
+PASS One of two batteries is insufficient
+PASS Complete pair restores operation
+PASS Reinstall does not bypass STOP
+PASS Legacy inverter also blocked without batteries

@@ -1,0 +1,8 @@
+using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;using ITPLN.SolarLearning;
+public static class AddElectricalLoads {
+ static Transform root;static Material mat;
+ static GameObject Part(string name,PrimitiveType type,Vector3 p,Vector3 size,Transform parent=null){var g=GameObject.CreatePrimitive(type);g.name=name;g.transform.SetParent(parent?parent:root);g.transform.position=p;g.transform.localScale=size;g.GetComponent<Renderer>().sharedMaterial=mat;return g;}
+ public static string Run(){var s=Object.FindFirstObjectByType<SolarSimulationSystem>();root=s.network.transform;var v=root.gameObject.AddComponent<ElectricalLoadVisual>();v.network=s.network;mat=AssetDatabase.LoadAssetAtPath<Material>("Assets/PLTS/SolarLearning/Protection/AC cable.mat");var bulb=Part("Lamp load bulb",PrimitiveType.Sphere,new Vector3(10.3f,1.13f,.08f),new Vector3(.12f,.12f,.12f));v.lamp=bulb.AddComponent<Light>();v.lamp.type=LightType.Point;v.lamp.range=.5f;v.lamp.intensity=0;v.lamp.shadows=LightShadows.None;
+ v.fan=new GameObject("Fan load rotor").transform;v.fan.SetParent(root);v.fan.position=new Vector3(11.1f,1.15f,.07f);Part("Fan hub",PrimitiveType.Sphere,v.fan.position,Vector3.one*.055f,v.fan);for(int i=0;i<4;i++){var blade=Part("Fan blade",PrimitiveType.Cube,v.fan.position,new Vector3(.05f,.2f,.015f),v.fan);blade.transform.localRotation=Quaternion.Euler(0,0,i*90);blade.transform.localPosition=Quaternion.Euler(0,0,i*90)*Vector3.up*.07f;}
+ for(int i=0;i<5;i++)Part("Resistive practice load fin",PrimitiveType.Cube,new Vector3(11.8f+i*.05f,1.14f,.08f),new Vector3(.025f,.14f,.04f));EditorSceneManager.SaveScene(s.gameObject.scene);return "Lamp, rotating fan and resistive practice load models saved.";}
+}

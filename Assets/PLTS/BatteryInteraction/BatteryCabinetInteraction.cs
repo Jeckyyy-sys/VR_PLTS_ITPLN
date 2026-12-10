@@ -76,12 +76,12 @@ public sealed class BatteryCabinetInteraction : MonoBehaviour
 
     private void Apply()
     {
-        bool allInstalled = System.Array.TrueForAll(Installed, installed => installed);
-        if (inverter) inverter.batteryAvailable = allInstalled;
+        bool allInstalled = Installed.Length > 0 && System.Array.TrueForAll(Installed, installed => installed);
+        if (inverter) inverter.SetBatteryInstallationAvailable(allInstalled);
         if (status)
-            status.text = IsOpen
+            status.text = (allInstalled ? "BATERAI LENGKAP — siap operasi.\n" : "BATERAI BELUM LENGKAP — keluaran PLTS terputus.\n") + (IsOpen
                 ? "Grab baterai untuk melepas. Lepaskan dekat dudukan untuk memasang.\nPASANG mengembalikan baterai ke dudukannya."
-                : "Pilih pegangan untuk membuka kabinet baterai.";
+                : "Pilih pegangan untuk membuka kabinet baterai.");
     }
 
     private void Log(string message)
@@ -89,3 +89,4 @@ public sealed class BatteryCabinetInteraction : MonoBehaviour
         if (trace) Debug.Log("[BatteryCabinet] " + message);
     }
 }
+

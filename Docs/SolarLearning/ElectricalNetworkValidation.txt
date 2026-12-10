@@ -1,0 +1,36 @@
+PASS 545 W PV yields 512.3 W AC at 94 percent
+PASS branch power conservation
+PASS branch current conservation
+PASS energy integral
+PASS branch energy sum equals main meter
+PASS demand curtailment to 100 W
+PASS all branches off stops consumption
+PASS selective DC trip at 35 A test
+PASS reset denied while fault active
+PASS DC recovery
+PASS AC trip cuts all branches
+PASS high fault fuse response
+PASS live fuse service denied
+PASS isolated fuse replacement
+PASS SPD shunt status without fictitious series trip
+PASS branch-only overcurrent isolation
+PASS night zero power
+PASS stop holds energy
+PASS meter page navigation
+PASS UI start binding
+PASS UI isolator binding
+PASS existing VR raycaster retained
+PASS complete energy meter rendered
+PASS VR ray hits START
+PASS VR ray hits STOP
+PASS VR ray hits DC ISOLATOR
+PASS VR ray hits UJI ARUS DC
+PASS VR ray hits UJI ARUS AC
+PASS VR ray hits UJI SURJA / SPD
+PASS VR ray hits HAPUS GANGGUAN
+PASS VR ray hits RESET BREAKER
+PASS VR ray hits SERVIS FUSE / SPD
+PASS VR ray hits LAMPU ON/OFF
+PASS VR ray hits KIPAS ON/OFF
+PASS VR ray hits PRAKTIK ON/OFF
+Frame=2870

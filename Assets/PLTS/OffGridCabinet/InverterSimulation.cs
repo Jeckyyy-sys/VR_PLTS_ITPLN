@@ -4,8 +4,52 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 public sealed class InverterSimulation : MonoBehaviour
 {
+    [Header("Optional PV learning model (assumed inverter ratings)")]
+    public ITPLN.SolarLearning.SolarPanelSimulation solarSource;
+    [Range(.5f, 1f)] public float solarConversionEfficiency = .94f;
+    [Min(1)] public float solarRatedAcWatts = 3000f;
+    [Min(0)] public float solarMinimumDcVoltage = 20f;
+    [Min(1)] public float solarMaximumDcVoltage = 500f;
+    public ITPLN.SolarLearning.ElectricalNetworkSimulation solarNetwork; private bool NetworkReady => !solarNetwork || (solarNetwork.DcPathClosed && solarNetwork.AcPathClosed && solarNetwork.DemandWatts > .01f); public bool SolarLearningActive { get; private set; }
+    private bool savedBattery, savedPv, savedAcOutput, savedAcInput, savedPowered;
+    public float SolarInputWatts { get; private set; }
+    public float SolarInputVoltage { get; private set; }
+    public float SolarInputCurrent { get; private set; }
+    public float SolarEfficiency => OutputWatts > 0 && SolarInputWatts > 0 ? OutputWatts / SolarInputWatts : 0;
+    public bool SolarVoltageValid => solarSource && solarSource.Voltage >= solarMinimumDcVoltage && solarSource.Voltage <= solarMaximumDcVoltage;
+    public void BeginSolarLearning(ITPLN.SolarLearning.SolarPanelSimulation source)
+    {
+        if (!SolarLearningActive) { savedBattery=BatteryConnected; savedPv=PvConnected; savedAcOutput=AcOutputConnected; savedAcInput=AcInputConnected; savedPowered=Powered; }
+        solarSource = source; SolarLearningActive = true;
+        PvConnected = true; AcOutputConnected = true; Powered = true;
+        RefreshOutputs();
+    }
+    public void StopSolarLearning() { if (!SolarLearningActive) return; Powered = false; RefreshOutputs(); }
+    public void ReturnToLegacyControl()
+    {
+        if (!SolarLearningActive) return;
+        SolarLearningActive=false; BatteryConnected=savedBattery; PvConnected=savedPv;
+        AcOutputConnected=savedAcOutput; AcInputConnected=savedAcInput; Powered=savedPowered;
+        SolarInputWatts=SolarInputVoltage=SolarInputCurrent=0;
+        RefreshOutputs();
+    }
+    public void RefreshSolarMeasurements()
+    {
+        OutputActive = BatteryInstallationReady && NetworkReady && Powered && AcOutputConnected && PvConnected && pvAvailable && SolarVoltageValid && solarSource.PowerWatts > .01f;
+        UpdateMeasurements(0);
+        if (loadIndicator) loadIndicator.SetActive(OutputActive);
+    }
     [Header("Assumed source availability for the learning simulation")]
     public bool batteryAvailable = true;
+    [Tooltip("Off-grid installation interlock: all removable batteries must be docked.")]
+    public bool requireInstalledBatteries;
+    public bool BatteryInstallationReady => !requireInstalledBatteries || batteryAvailable;
+    public void SetBatteryInstallationAvailable(bool available)
+    {
+        batteryAvailable = available;
+        RefreshOutputs();
+        if (solarNetwork && solarNetwork.system) solarNetwork.system.Evaluate(0);
+    }
     public bool pvAvailable = true;
     public bool externalAcAvailable;
     public TMP_Text lcd;
@@ -41,8 +85,9 @@ public sealed class InverterSimulation : MonoBehaviour
     private float nextDisplayTime;
     private string message = "Aktifkan BATT, tahan POWER 1 detik, lalu aktifkan AC OUT.";
 
-    private bool SourceAvailable =>
-        (BatteryConnected && batteryAvailable) || (AcInputConnected && externalAcAvailable);
+    private bool SourceAvailable => BatteryInstallationReady && (SolarLearningActive
+        ? PvConnected && pvAvailable && SolarVoltageValid && solarSource.PowerWatts > .01f
+        : (BatteryConnected && batteryAvailable) || (AcInputConnected && externalAcAvailable));
 
     private void Start()
     {
@@ -94,6 +139,20 @@ public sealed class InverterSimulation : MonoBehaviour
 
     private void UpdateMeasurements(float seconds)
     {
+        if (SolarLearningActive)
+        {
+            // PV-only exercise: existing battery hardware remains, but is not an unmodelled energy source.
+            float efficiency = Mathf.Clamp(solarConversionEfficiency, .5f, 1f);
+            SolarInputVoltage = (!solarNetwork || solarNetwork.DcPathClosed) && PvConnected && pvAvailable && solarSource ? solarSource.Voltage : 0;
+            SolarInputWatts = BatteryInstallationReady && NetworkReady && OutputActive && solarSource ? Mathf.Min(Mathf.Min(solarSource.PowerWatts, solarNetwork ? solarNetwork.DemandWatts / efficiency : float.MaxValue), Mathf.Max(1, solarRatedAcWatts) / efficiency) : 0;
+            SolarInputCurrent = SolarInputVoltage > 0 ? SolarInputWatts / SolarInputVoltage : 0;
+            OutputWatts = SolarInputWatts * efficiency;
+            OutputVoltage = OutputWatts > .01f ? Mathf.Max(1, nominalVoltage) : 0;
+            OutputCurrent = OutputVoltage > 0 ? OutputWatts / (OutputVoltage * Mathf.Clamp(powerFactor, .1f, 1)) : 0;
+            EnergyKwh += OutputWatts * (double)seconds / 3600000d;
+            MotorRpm = Mathf.MoveTowards(MotorRpm, OutputWatts > 0 ? 120 * frequencyHz / Mathf.Max(2,motorPoles) * .97f : 0, 600 * seconds);
+            return;
+        }
         requestedLoadWatts = Mathf.Clamp(requestedLoadWatts, 50f, 1000f);
         OutputVoltage = OutputActive ? Mathf.Max(1f, nominalVoltage) : 0f;
         OutputWatts = OutputActive ? requestedLoadWatts : 0f;
@@ -145,14 +204,14 @@ public sealed class InverterSimulation : MonoBehaviour
 
     public void RefreshOutputs()
     {
-        if (!SourceAvailable && Powered)
+        if (!SourceAvailable && Powered && !SolarLearningActive)
         {
             Powered = false;
             message = "Sumber terputus. Aktifkan sumber lalu tahan POWER untuk mulai kembali.";
         }
 
         previousSourceAvailable = SourceAvailable;
-        OutputActive = Powered && AcOutputConnected;
+        OutputActive = BatteryInstallationReady && Powered && AcOutputConnected && (!SolarLearningActive || (SourceAvailable && NetworkReady));
         if (loadIndicator != null)
             loadIndicator.SetActive(OutputActive);
 
@@ -180,6 +239,16 @@ public sealed class InverterSimulation : MonoBehaviour
 
         if (statusBoard != null)
         {
+            if (SolarLearningActive)
+            {
+                statusBoard.text = "SIMULASI PV → INVERTER\n\n" + (BatteryInstallationReady ? "BATERAI TERPASANG\n" : "BATERAI BELUM TERPASANG — OUTPUT OFF\n")
+                    + $"PV {(PvConnected ? "ON" : "OFF")}  |  AC OUT {(AcOutputConnected ? "ON" : "OFF")}\n"
+                    + $"DC {SolarInputVoltage:F1} V | {SolarInputCurrent:F2} A\n{SolarInputWatts:F1} W input\n"
+                    + $"AC {OutputVoltage:F0} V | {OutputWatts:F1} W\nEfisiensi {SolarEfficiency*100:F1}%\n\n"
+                    + "Baterai wajib terpasang untuk operasi off-grid. Energi baterai belum dimodelkan.\n"
+                    + "Rating inverter dan efisiensi adalah asumsi Inspector.\nGunakan dashboard Solar Learning.";
+                return;
+            }
             string pv = PvConnected && pvAvailable ? "TERSEDIA" : "TERPUTUS";
             string ac = AcInputConnected && externalAcAvailable ? "TERSEDIA" : "TIDAK TERSEDIA";
             statusBoard.text = "SIMULASI INVERTER\n\n"
@@ -219,3 +288,4 @@ public sealed class InverterSimulation : MonoBehaviour
             loadIndicator.SetActive(false);
     }
 }
+

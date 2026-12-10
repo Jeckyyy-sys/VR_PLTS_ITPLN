@@ -1,0 +1,39 @@
+PASS Synchronization blocks immediate injection
+PASS Grid synchronization completes
+PASS Synchronization waiting time adds no PV energy
+PASS Grid supplies load during synchronization
+PASS 7S array uses existing module calculation
+PASS Inverter conversion 96 percent
+PASS PV split conserves power
+PASS Load supply conserves power
+PASS Three-phase line current
+PASS Production kWh integration
+PASS Grid loss immediately blocks all delivery
+PASS No generation during outage
+PASS Reconnection delay enforced
+PASS Reconnection after delay
+PASS Out-of-range frequency disconnects
+PASS Out-of-range voltage disconnects
+PASS DC isolation stops PV; grid still supplies load
+PASS AC breaker stops inverter injection
+PASS Night imports building demand
+PASS PV deficit imported
+PASS All PV exported with no load
+PASS Off-grid battery interlock does not block on-grid
+PASS Stop halts on-grid energy counters
+PASS On-grid page opens without overlap
+PASS UI start bound
+PASS UI grid failure bound
+PASS VR ray hits START ON-GRID
+PASS VR ray hits STOP ON-GRID
+PASS VR ray hits DC ON / OFF
+PASS VR ray hits AC ON / OFF
+PASS VR ray hits JARINGAN ON/OFF
+PASS VR ray hits BEBAN −500 W
+PASS VR ray hits BEBAN +500 W
+PASS VR ray hits RESET kWh
+PASS VR ray hits ON-GRID
+PASS Only corrected facade panels assigned
+PASS Actual indoor inverter reference
+PASS Automatic environment advances with on-grid only
+Frame=2307

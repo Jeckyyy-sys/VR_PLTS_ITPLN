@@ -1,0 +1,40 @@
+PASS All model references assigned
+PASS All UI graphics have CanvasRenderer
+PASS World Space Canvas
+PASS XR tracked graphic raycaster installed
+PASS STC panel power W = 545.000
+PASS STC AC at 94% W = 512.300
+PASS PV V times I equals W = 545.000
+PASS Inverter input V times I equals W = 545.000
+PASS Half irradiance DC W = 272.500
+PASS Half irradiance AC W = 256.150
+PASS Hot panel 50 C DC W = 490.500
+PASS Hot panel AC W = 461.070
+PASS Dark output zero = 0.000
+PASS Dark disables output indicator
+PASS Power recovers after darkness without restarting
+PASS Existing PV switch disconnects flow = 0.000
+PASS Existing AC OUT switch disconnects load = 0.000
+PASS Inverter rating clips AC W = 200.000
+PASS No unmodelled input energy at clipping
+PASS Out-of-range DC inhibits AC = 0.000
+PASS Automatic midnight darkness = 0.000
+PASS Automatic time advances
+PASS Automatic noon irradiance = 1000.000
+PASS Sun direction changes with time
+PASS NOCT thermal response warms panel
+PASS Automatic mode selected
+PASS All three history graphs sampled
+PASS AC energy integrated
+PASS DC and AC routes active and linked
+PASS Energy pulses move on cable route
+PASS Desktop screen ray hits actual Start button
+PASS Tracked VR ray reaches actual Start button
+PASS Actual slider pointer/drag adjusts irradiance
+PASS Stop disables AC = 0.000
+PASS Stop pauses simulation time
+PASS Reset clears history and energy
+PASS Reset restores STC manual conditions = 545.000
+PASS Legacy inverter state restored
+PASS Player loop advances
+Frames 2558 -> 2644
