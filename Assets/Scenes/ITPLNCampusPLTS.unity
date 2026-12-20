@@ -1555,8 +1555,8 @@ Transform:
   m_GameObject: {fileID: 5377874}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.19936793, z: 0, w: 0.9799247}
-  m_LocalPosition: {x: -4.6, y: 1.0699999, z: -1.0999999}
-  m_LocalScale: {x: 1.05, y: 0.75, z: 1.05}
+  m_LocalPosition: {x: 8.01, y: 0.48, z: -1.4}
+  m_LocalScale: {x: 1.05, y: 1.6154147, z: 1.05}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
@@ -16222,7 +16222,7 @@ Transform:
   m_GameObject: {fileID: 49282292}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.12, y: 1.3, z: -2.99}
+  m_LocalPosition: {x: 3.3400004, y: 1.3, z: -2.35}
   m_LocalScale: {x: 0.12, y: 2.6, z: 1.6}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -47660,6 +47660,8 @@ GameObject:
   - component: {fileID: 132053776}
   - component: {fileID: 132053775}
   - component: {fileID: 132053774}
+  - component: {fileID: 132053778}
+  - component: {fileID: 132053777}
   m_Layer: 0
   m_Name: Hybrid cabinet body
   m_TagString: Untagged
@@ -47760,6 +47762,97 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 132053772}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &132053777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132053772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a711201cadd5e55489c0864b2fae20f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ITPLN.SolarLearning.EquipmentInfoTarget
+  popup: {fileID: 100250295}
+  title: PANEL LISTRIK HIBRIDA
+  description: Panel ini mengatur listrik dari turbin angin dan panel surya untuk
+    mengisi baterai dan menyalakan peralatan melalui inverter.
+--- !u!114 &132053778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 132053772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a35f6cfbfba9b548aaa00d52cfe8a50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable
+  m_InteractionManager: {fileID: 0}
+  m_Colliders:
+  - {fileID: 132053775}
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
 --- !u!1 &133228603
 GameObject:
   m_ObjectHideFlags: 0
@@ -79881,8 +79974,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &232123511
 GameObject:
   m_ObjectHideFlags: 0
@@ -95308,13 +95399,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 280013691}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 0.6, z: -4.14}
+  m_LocalRotation: {x: -0, y: -0.5931884, z: -0, w: 0.80506366}
+  m_LocalPosition: {x: 10.32, y: 0.39, z: -1.18}
   m_LocalScale: {x: 1, y: 1.4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1247127962}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -72.767, z: 0}
 --- !u!23 &280013693
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -120717,8 +120808,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &362169799
 GameObject:
   m_ObjectHideFlags: 0
@@ -136242,7 +136331,7 @@ Transform:
   m_GameObject: {fileID: 408157660}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.32, y: 1.3, z: -2.99}
+  m_LocalPosition: {x: 1.1400006, y: 1.3, z: -2.35}
   m_LocalScale: {x: 0.12, y: 2.6, z: 1.6}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -150649,6 +150738,8 @@ GameObject:
   - component: {fileID: 450660507}
   - component: {fileID: 450660506}
   - component: {fileID: 450660505}
+  - component: {fileID: 450660509}
+  - component: {fileID: 450660508}
   m_Layer: 0
   m_Name: Hybrid lower door
   m_TagString: Untagged
@@ -150749,6 +150840,97 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 450660503}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &450660508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450660503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a711201cadd5e55489c0864b2fae20f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ITPLN.SolarLearning.EquipmentInfoTarget
+  popup: {fileID: 100250295}
+  title: PANEL LISTRIK HIBRIDA
+  description: Panel ini mengatur listrik dari turbin angin dan panel surya untuk
+    mengisi baterai dan menyalakan peralatan melalui inverter.
+--- !u!114 &450660509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450660503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a35f6cfbfba9b548aaa00d52cfe8a50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable
+  m_InteractionManager: {fileID: 0}
+  m_Colliders:
+  - {fileID: 450660506}
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
 --- !u!1 &451295700
 GameObject:
   m_ObjectHideFlags: 0
@@ -202357,8 +202539,8 @@ Transform:
   m_GameObject: {fileID: 618230123}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 0.6, z: -3.56}
-  m_LocalScale: {x: 1, y: 1.4, z: 1}
+  m_LocalPosition: {x: 8.99, y: 0.49, z: -1.25}
+  m_LocalScale: {x: 1, y: 1.45152, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1247127962}
@@ -206038,7 +206220,7 @@ Transform:
   m_GameObject: {fileID: 628000381}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.22, y: 2.65, z: -2.99}
+  m_LocalPosition: {x: 2.24, y: 2.65, z: -2.35}
   m_LocalScale: {x: 2.5, y: 0.12, z: 1.85}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -222524,8 +222706,8 @@ Transform:
   m_GameObject: {fileID: 688647386}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 0.6, z: -2.98}
-  m_LocalScale: {x: 1, y: 1.4, z: 1}
+  m_LocalPosition: {x: 7.09, y: 0.48, z: -1.44}
+  m_LocalScale: {x: 1, y: 1.57724, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1247127962}
@@ -230598,8 +230780,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &712044803
 GameObject:
   m_ObjectHideFlags: 0
@@ -252698,7 +252878,7 @@ Transform:
   m_GameObject: {fileID: 780026380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.22, y: 1.5, z: -2.19}
+  m_LocalPosition: {x: 2.24, y: 1.5, z: -1.55}
   m_LocalScale: {x: 2.05, y: 2.1, z: 0.03}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -274398,6 +274578,152 @@ LineRenderer:
   m_UseWorldSpace: 0
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!1 &841840044
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 841840045}
+  - component: {fileID: 841840048}
+  - component: {fileID: 841840047}
+  - component: {fileID: 841840046}
+  m_Layer: 0
+  m_Name: Hybrid panel information
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &841840045
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841840044}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.99, z: -0.18}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1476993376}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &841840046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841840044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a711201cadd5e55489c0864b2fae20f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ITPLN.SolarLearning.EquipmentInfoTarget
+  popup: {fileID: 100250295}
+  title: PANEL LISTRIK HIBRIDA
+  description: Panel ini mengatur listrik dari turbin angin dan panel surya untuk
+    mengisi baterai dan menyalakan peralatan melalui inverter.
+--- !u!114 &841840047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841840044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a35f6cfbfba9b548aaa00d52cfe8a50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable
+  m_InteractionManager: {fileID: 0}
+  m_Colliders:
+  - {fileID: 841840048}
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+--- !u!65 &841840048
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841840044}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.96, y: 0.82, z: 0.006}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &841981626
 GameObject:
   m_ObjectHideFlags: 0
@@ -311048,8 +311374,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &952760342
 GameObject:
   m_ObjectHideFlags: 0
@@ -343726,8 +344050,8 @@ Transform:
   m_GameObject: {fileID: 1052853128}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 0.6, z: -1.82}
-  m_LocalScale: {x: 1, y: 1.4, z: 1}
+  m_LocalPosition: {x: 6.17, y: 0.49865, z: -1.51}
+  m_LocalScale: {x: 1, y: 1.6309999, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1247127962}
@@ -373829,7 +374153,7 @@ Transform:
   m_GameObject: {fileID: 1155638008}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.22, y: 1.3, z: -3.74}
+  m_LocalPosition: {x: 2.24, y: 1.3, z: -3.1}
   m_LocalScale: {x: 2.25, y: 2.6, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -392504,8 +392828,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &1218109959
 GameObject:
   m_ObjectHideFlags: 0
@@ -397465,13 +397787,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1235347951}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.25038, z: 0, w: 0.96814764}
-  m_LocalPosition: {x: -5.79, y: 0.52, z: -2.29}
+  m_LocalRotation: {x: -0, y: -0.37272212, z: -0, w: 0.92794305}
+  m_LocalPosition: {x: 10.246876, y: 0.45999998, z: -3.2722597}
   m_LocalScale: {x: 0.82, y: 1, z: 0.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -43.767, z: 0}
 --- !u!23 &1235347953
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -442875,8 +443197,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &1373289407
 GameObject:
   m_ObjectHideFlags: 0
@@ -447171,13 +447491,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1392407025}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.2200003, y: 0.52, z: -2.29}
+  m_LocalRotation: {x: -0, y: -0.5931884, z: -0, w: 0.80506366}
+  m_LocalPosition: {x: 10.119488, y: 0.45999998, z: -3.6829567}
   m_LocalScale: {x: 0.82, y: 1, z: 0.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -72.767, z: 0}
 --- !u!23 &1392407027
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -477033,6 +477353,7 @@ Transform:
   - {fileID: 961947306}
   - {fileID: 2007701319}
   - {fileID: 129067041}
+  - {fileID: 841840045}
   m_Father: {fileID: 204714093}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1476993377
@@ -480617,8 +480938,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &1489510123
 GameObject:
   m_ObjectHideFlags: 0
@@ -505432,13 +505751,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1576030300}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.4848096, z: 0, w: 0.8746197}
-  m_LocalPosition: {x: -5.38, y: 0.52, z: -2.3}
+  m_LocalRotation: {x: -0, y: -0.12851158, z: -0, w: 0.991708}
+  m_LocalPosition: {x: 10.377893, y: 0.45999998, z: -2.8836284}
   m_LocalScale: {x: 0.82, y: 1, z: 0.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -14.767, z: 0}
 --- !u!23 &1576030302
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -513773,7 +514092,7 @@ Transform:
   m_GameObject: {fileID: 1603839938}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.92, y: 0, z: -2.74}
+  m_LocalPosition: {x: 4.54, y: 0, z: -2.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -514651,7 +514970,7 @@ Transform:
   m_GameObject: {fileID: 1606576219}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.4, y: 0.025, z: -3.49}
+  m_LocalPosition: {x: 2.27, y: 0.025, z: -3.27}
   m_LocalScale: {x: 2.35, y: 0.05, z: 4.7}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -528482,13 +528801,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1647263087}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.8480481, z: 0, w: 0.52991927}
-  m_LocalPosition: {x: -4.5, y: 0.52, z: -2.29}
+  m_LocalRotation: {x: -0, y: 0.36839056, z: -0, w: 0.9296711}
+  m_LocalPosition: {x: 10.6290455, y: 0.45999998, z: -2.04017}
   m_LocalScale: {x: 0.82, y: 1, z: 0.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 43.233, z: 0}
 --- !u!23 &1647263089
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -564781,7 +565100,7 @@ Transform:
   m_GameObject: {fileID: 1754849138}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.72, y: 0.018, z: -2.64}
+  m_LocalPosition: {x: 3.7400005, y: 0.018, z: -2}
   m_LocalScale: {x: 5.4, y: 0.035, z: 2.1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -600972,7 +601291,7 @@ Transform:
   m_GameObject: {fileID: 1864528544}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.92, y: 0, z: -2.74}
+  m_LocalPosition: {x: -1.25, y: 0, z: -2.47}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -612232,8 +612551,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &1891556888
 GameObject:
   m_ObjectHideFlags: 0
@@ -613215,8 +613532,8 @@ Transform:
   m_GameObject: {fileID: 1896597609}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.6, y: 0.55, z: -1.0999999}
-  m_LocalScale: {x: 1.25, y: 0.75, z: 1.25}
+  m_LocalPosition: {x: 5.22, y: 0.51, z: -1.47}
+  m_LocalScale: {x: 1.25, y: 1.641454, z: 1.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
@@ -622375,13 +622692,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1922537191}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.68835455, z: 0, w: 0.7253744}
-  m_LocalPosition: {x: -4.9300003, y: 0.52, z: -2.29}
+  m_LocalRotation: {x: -0, y: 0.1238856, z: -0, w: 0.9922965}
+  m_LocalPosition: {x: 10.501657, y: 0.45999998, z: -2.4508667}
   m_LocalScale: {x: 0.82, y: 1, z: 0.92}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 707743016}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 14.233, z: 0}
 --- !u!23 &1922537193
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -631356,8 +631673,8 @@ Transform:
   m_GameObject: {fileID: 1954739939}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.27, y: 0.6, z: -2.4}
-  m_LocalScale: {x: 1, y: 1.4, z: 1}
+  m_LocalPosition: {x: 4.13, y: 0.46, z: -1.34}
+  m_LocalScale: {x: 1, y: 1.70422, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1247127962}
@@ -644312,8 +644629,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &1990377786
 GameObject:
   m_ObjectHideFlags: 0
@@ -665392,8 +665707,6 @@ MonoBehaviour:
   popup: {fileID: 100250295}
   title: PANEL SURYA
   description: Panel surya mengubah cahaya matahari menjadi listrik arus searah (DC).
-    Listrik ini dialirkan ke inverter untuk diubah menjadi arus bolak-balik (AC)
-    yang digunakan oleh peralatan listrik.
 --- !u!1 &2056077560
 GameObject:
   m_ObjectHideFlags: 0
