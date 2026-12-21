@@ -23,7 +23,7 @@ public sealed class SolarPanelSimulation : MonoBehaviour {
  }
  public void Evaluate(float irradiance,float temperature){Irradiance=Mathf.Clamp(irradiance,0,1400);CellTemperature=Mathf.Clamp(temperature,-20,100);PowerWatts=PowerAt(NominalWatts,Irradiance,CellTemperature,powerTemperatureCoefficient,dcDerating);
   // Vmp is held at its label value: no unsupported diode/voltage-temperature curve is invented.
-  Voltage=PowerWatts>.001f?Mathf.Max(1,referenceMppVoltage)*Mathf.Max(1,seriesPanels):0;Current=Voltage>0?PowerWatts/Voltage:0;
+  Voltage=PowerWatts>0?Mathf.Max(1,referenceMppVoltage)*Mathf.Max(1,seriesPanels):0;Current=Voltage>0?PowerWatts/Voltage:0;
  }
 }
 }

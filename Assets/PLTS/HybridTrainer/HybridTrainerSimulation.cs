@@ -18,6 +18,8 @@ public sealed class HybridTrainerSimulation : MonoBehaviour
     public float DummyWatts { get; private set; }
     public float BatteryWatts { get; private set; }
     public float OutputWatts { get; private set; }
+    public float ConversionLossWatts => inverterOn ? OutputWatts/.9f - OutputWatts : 0;
+    public float StandbyWatts => inverterOn ? 5 : 0;
     public bool LampLit => inverterOn && lampSwitch;
     public bool Warning => batteryPercent <= 15;
     public string Message { get; private set; } = "Pilih sumber, lalu START inverter.";
@@ -37,21 +39,26 @@ public sealed class HybridTrainerSimulation : MonoBehaviour
         WindWatts = windOn ? 180 * Mathf.Pow(wind,3) : 0;
         SolarWatts = solarOn ? 200 * sunlight : 0;
         OutputWatts = LampLit ? 40 : 0;
-        float demand = inverterOn ? OutputWatts/.9f+5 : 0;
+        float demand = OutputWatts + ConversionLossWatts + StandbyWatts;
         float supply = WindWatts + SolarWatts;
         // Test load uses generated energy only. Diversion absorbs surplus at full charge.
         DummyWatts = Mathf.Min(dummyLevel*40, supply);
-        if(batteryPercent >= 99.9f) DummyWatts = Mathf.Max(DummyWatts, supply-demand);
+        if(batteryPercent >= 100f) DummyWatts = Mathf.Max(DummyWatts, supply-demand);
         BatteryWatts = supply - DummyWatts - demand;
         if(batteryPercent <= 0) BatteryWatts = Mathf.Max(0, BatteryWatts);
     }
+    // Carry fractional charge across frames, even when the change is below float resolution.
+    double charge;
+    float lastPercent = -1;
     public void Advance(float seconds)
     {
         // One-second integration keeps cutoff and full-charge diversion correct when time is advanced.
+        if(lastPercent!=batteryPercent) charge=batteryPercent;
         float remaining = Mathf.Clamp(seconds,0,3600);
         while(remaining > 0) {
             float dt = Mathf.Min(remaining,1); Recalculate();
-            batteryPercent = Mathf.Clamp(batteryPercent + BatteryWatts*dt/3600,0,100); // 100 Wh teaching battery
+            charge = System.Math.Clamp(charge + BatteryWatts*(double)dt/3600d,inverterOn?10d:0d,100d);
+            lastPercent=batteryPercent=(float)charge; // 100 Wh teaching battery
             remaining -= dt;
         }
         Recalculate();
@@ -74,7 +81,7 @@ public sealed class HybridTrainerSimulation : MonoBehaviour
     }
     public void ResetSimulation() {
         windOn=solarOn=inverterOn=lampSwitch=false; dummyLevel=0;
-        wind=.6f; sunlight=.8f; batteryPercent=65;
+        wind=.6f; sunlight=.8f; batteryPercent=65; lastPercent=-1;
         Message="Pilih sumber, lalu START inverter."; Recalculate();
     }
     void Tint(Renderer r, Color color, bool on) {

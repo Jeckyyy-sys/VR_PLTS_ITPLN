@@ -6,9 +6,41 @@ public sealed class EquipmentInfoPopup:MonoBehaviour {
  public Button close;
  public Canvas canvas;
  readonly System.Collections.Generic.Dictionary<Collider,string> hits = new();
- void Start(){close.onClick.AddListener(Hide);Hide();CampusEquipment.Bind(this,hits);}
- public void Show(string title,string description){var camera=Camera.main;if(!camera)return;canvas.worldCamera=camera;view.transform.position=camera.transform.position+camera.transform.forward*1.15f-camera.transform.up*.08f;view.transform.rotation=Quaternion.LookRotation(view.transform.position-camera.transform.position,camera.transform.up);heading.text=title;body.text=description;view.SetActive(true);Debug.Log("[EquipmentInfo] "+title,this);}
- public void Hide(){view.SetActive(false);}
+ CampusLearningJourney journey;
+ System.Collections.IEnumerator Start(){
+  close.onClick.AddListener(Hide);Hide();CampusEquipment.Bind(this,hits);
+  yield return null;
+  var ui=FindFirstObjectByType<OnGridUI>();
+  if(!ui||!ui.model||!ui.model.environment||!ui.selectionPage)yield break;
+  var conversion=ui.selectionPage.GetComponent<EnergyConversionLab>();
+  if(!conversion)yield break;
+  journey=gameObject.AddComponent<CampusLearningJourney>();
+  journey.Bind(this,ui,conversion);
+  if(!view.activeSelf)journey.Menu();
+ }
+ PhotovoltaicLab lab;
+ public void Show(string title,string description){
+  if(journey && journey.BlockEquipment)return;
+  Present(title,description);
+  if(journey && title=="PANEL SURYA" && lab)journey.PanelSelected(lab);
+ }
+ internal void Present(string title,string description){
+  var camera=Camera.main;if(!camera)return;
+  canvas.worldCamera=camera;
+  VrPresentation.Place(view.transform,camera,!title.Contains(" / ") && title!="KONVERSI ENERGI",journey && journey.MenuVisible);
+  heading.text=title;body.text=description;
+  bool isPanel=title=="PANEL SURYA";
+  if(isPanel&&!lab){
+   var source=FindFirstObjectByType<SolarSimulationSystem>();
+   if(source&&source.panel&&source.temperature&&source.sunlight&&source.inverter){
+    lab=view.AddComponent<PhotovoltaicLab>();
+    lab.Bind(this,source);
+   }
+  }
+  if(lab)lab.Offer(isPanel);
+  view.SetActive(true);Debug.Log("[EquipmentInfo] "+title,this);
+ }
+ public void Hide(){if(journey&&journey.ReturnFromHelp())return;if(journey)journey.Dismiss();view.SetActive(false);}
  void Update(){if(Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame)Hide();var mouse=Mouse.current;var camera=Camera.main;if(mouse==null||camera==null||!mouse.leftButton.wasPressedThisFrame)return;
  // UI clicks must not pass through the popup and select equipment behind it.
  if(view.activeSelf)return;if(EventSystem.current&&EventSystem.current.IsPointerOverGameObject())return;

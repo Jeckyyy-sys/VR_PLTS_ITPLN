@@ -53,7 +53,7 @@ public sealed class ElectricalNetworkSimulation : MonoBehaviour {
   else if(dcTime>=breakerDelaySeconds){DcBreakerTripped=true;Log("DC BREAKER TRIP — arus lebih.");}
  }
  void Dispatch(){var inv=system.inverter;float demand=DemandWatts;foreach(var b in branches){b.Watts=Engaged&&b.closed&&!b.Tripped&&AcPathClosed&&demand>0?inv.OutputWatts*Mathf.Max(0,b.demandWatts)/demand:0;b.Amps=inv.OutputVoltage>0?b.Watts/(inv.OutputVoltage*Mathf.Clamp(inv.powerFactor,.1f,1)):0;}}
- public void Commit(float dt){Dispatch();if(!Engaged)return;bool changed=false;var inv=system.inverter;bool energized=system.Running&&inv.OutputWatts>.01f;AcSensorAmps=energized?(AcTestActive?Mathf.Max(0,acTestAmps):DeliveredAmps):0;
+ public void Commit(float dt){if(!Engaged){foreach(var b in branches)b.Watts=b.Amps=0;return;}Dispatch();bool changed=false;var inv=system.inverter;bool energized=system.Running&&inv.OutputWatts>.01f;AcSensorAmps=energized?(AcTestActive?Mathf.Max(0,acTestAmps):DeliveredAmps):0;
   acTime=AcSensorAmps>acMainBreakerAmps?acTime+Mathf.Max(0,dt):0;
   if(!AcMainTripped&&acTime>=breakerDelaySeconds){AcMainTripped=true;changed=true;Log("AC MAIN TRIP — distribusi diputus.");}
   foreach(var b in branches){b.tripTime=b.Amps>b.breakerAmps?b.tripTime+Mathf.Max(0,dt):0;if(!b.Tripped&&b.tripTime>=breakerDelaySeconds){b.Tripped=true;changed=true;Log("MCB cabang "+b.label+" TRIP.");}}
@@ -68,6 +68,13 @@ public sealed class ElectricalNetworkSimulation : MonoBehaviour {
  public void ResetBreakers(){if(OvercurrentTestPending){Log("Reset ditolak: hilangkan sinyal gangguan dahulu.");return;}DcBreakerTripped=AcMainTripped=false;dcTime=acTime=0;foreach(var b in branches){b.Tripped=false;b.tripTime=0;}Log("Breaker di-reset. Fuse putus tetap memerlukan penggantian.");system.Evaluate(0);}
  public void ServiceFuseAndSpd(){if(isolatorClosed||OvercurrentTestPending){Log("Servis ditolak: buka isolator dan hapus gangguan dahulu.");return;}FuseBlown=false;SpdHealthy=true;fuseHeating=0;Log("Fuse dan SPD diservis dalam kondisi isolasi.");system.Evaluate(0);}
  public void ToggleBranch(int index){if(index<0||index>=branches.Length)return;branches[index].closed=!branches[index].closed;Log(branches[index].label+" "+(branches[index].closed?"ON":"OFF"));system.Evaluate(0);}
+ public void ResetSession(){
+  DcTestActive=AcTestActive=DcBreakerTripped=AcMainTripped=FuseBlown=false;
+  SpdHealthy=isolatorClosed=true;
+  dcTime=acTime=fuseHeating=DcSensorAmps=AcSensorAmps=0;
+  foreach(var b in branches){b.closed=true;b.Tripped=false;b.tripTime=b.Watts=b.Amps=0;}
+  ResetEnergy();LastAction="Simulasi direset. Proteksi siap.";
+ }
  public void ResetEnergy(){foreach(var b in branches)b.Kwh=0;}
 }
 }

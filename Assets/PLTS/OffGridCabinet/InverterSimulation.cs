@@ -15,11 +15,14 @@ public sealed class InverterSimulation : MonoBehaviour
     public float SolarInputWatts { get; private set; }
     public float SolarInputVoltage { get; private set; }
     public float SolarInputCurrent { get; private set; }
+    public float ConversionLossWatts => SolarLearningActive ? Mathf.Max(0, SolarInputWatts - OutputWatts) : 0;
+    public float UnusedPvWatts => solarSource ? Mathf.Max(0, solarSource.PowerWatts - SolarInputWatts) : 0;
+    public string EfficiencyLabel => SolarInputWatts > 0 ? $"{SolarEfficiency*100:F1}%" : "—";
     public float SolarEfficiency => OutputWatts > 0 && SolarInputWatts > 0 ? OutputWatts / SolarInputWatts : 0;
     public bool SolarVoltageValid => solarSource && solarSource.Voltage >= solarMinimumDcVoltage && solarSource.Voltage <= solarMaximumDcVoltage;
     public void BeginSolarLearning(ITPLN.SolarLearning.SolarPanelSimulation source)
     {
-        if (!SolarLearningActive) { savedBattery=BatteryConnected; savedPv=PvConnected; savedAcOutput=AcOutputConnected; savedAcInput=AcInputConnected; savedPowered=Powered; }
+        if (!SolarLearningActive) { legacyEnergy=EnergyKwh; savedBattery=BatteryConnected; savedPv=PvConnected; savedAcOutput=AcOutputConnected; savedAcInput=AcInputConnected; savedPowered=Powered; }
         solarSource = source; SolarLearningActive = true;
         PvConnected = true; AcOutputConnected = true; Powered = true;
         RefreshOutputs();
@@ -28,11 +31,14 @@ public sealed class InverterSimulation : MonoBehaviour
     public void ReturnToLegacyControl()
     {
         if (!SolarLearningActive) return;
-        SolarLearningActive=false; BatteryConnected=savedBattery; PvConnected=savedPv;
+        SolarLearningActive=false; EnergyKwh=legacyEnergy; BatteryConnected=savedBattery; PvConnected=savedPv;
         AcOutputConnected=savedAcOutput; AcInputConnected=savedAcInput; Powered=savedPowered;
         SolarInputWatts=SolarInputVoltage=SolarInputCurrent=0;
         RefreshOutputs();
     }
+    public void SetSessionEnergy(double kwh) { if (SolarLearningActive) EnergyKwh = kwh; }
+    private double legacyEnergy;
+    public void ResetSolarMeter() { if (SolarLearningActive) EnergyKwh = 0; powerHeld = false; }
     public void RefreshSolarMeasurements()
     {
         OutputActive = BatteryInstallationReady && NetworkReady && Powered && AcOutputConnected && PvConnected && pvAvailable && SolarVoltageValid && solarSource.PowerWatts > .01f;
@@ -99,6 +105,7 @@ public sealed class InverterSimulation : MonoBehaviour
         if (SourceAvailable != previousSourceAvailable)
             RefreshOutputs();
 
+        if (SolarLearningActive && solarNetwork && solarNetwork.system && !solarNetwork.system.Running) powerHeld = false;
         if (powerHeld && Time.unscaledTime - powerPressedAt >= 1f)
         {
             powerHeld = false;
@@ -149,7 +156,7 @@ public sealed class InverterSimulation : MonoBehaviour
             OutputWatts = SolarInputWatts * efficiency;
             OutputVoltage = OutputWatts > .01f ? Mathf.Max(1, nominalVoltage) : 0;
             OutputCurrent = OutputVoltage > 0 ? OutputWatts / (OutputVoltage * Mathf.Clamp(powerFactor, .1f, 1)) : 0;
-            EnergyKwh += OutputWatts * (double)seconds / 3600000d;
+            // The learning session integrates the final post-protection power once.
             MotorRpm = Mathf.MoveTowards(MotorRpm, OutputWatts > 0 ? 120 * frequencyHz / Mathf.Max(2,motorPoles) * .97f : 0, 600 * seconds);
             return;
         }
@@ -244,7 +251,7 @@ public sealed class InverterSimulation : MonoBehaviour
                 statusBoard.text = "SIMULASI PV → INVERTER\n\n" + (BatteryInstallationReady ? "BATERAI TERPASANG\n" : "BATERAI BELUM TERPASANG — OUTPUT OFF\n")
                     + $"PV {(PvConnected ? "ON" : "OFF")}  |  AC OUT {(AcOutputConnected ? "ON" : "OFF")}\n"
                     + $"DC {SolarInputVoltage:F1} V | {SolarInputCurrent:F2} A\n{SolarInputWatts:F1} W input\n"
-                    + $"AC {OutputVoltage:F0} V | {OutputWatts:F1} W\nEfisiensi {SolarEfficiency*100:F1}%\n\n"
+                    + $"AC {OutputVoltage:F0} V | {OutputWatts:F1} W\nEfisiensi {EfficiencyLabel}\n\n"
                     + "Baterai wajib terpasang untuk operasi off-grid. Energi baterai belum dimodelkan.\n"
                     + "Rating inverter dan efisiensi adalah asumsi Inspector.\nGunakan dashboard Solar Learning.";
                 return;
